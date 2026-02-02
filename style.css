@@ -1,0 +1,36 @@
+
+    /* Aqui dizemos que o fundo da página será rosa claro e o texto centralizado */
+    body {
+        background-color: #ffe6e6;
+        font-family: 'Arial', sans-serif;
+        text-align: center;
+        padding-top: 100px;
+    }
+
+    /* Estilo dos botões */
+    button {
+        font-size: 20px;
+        padding: 10px 20px;
+        margin: 10px;
+        cursor: pointer;
+        border: none;
+        border-radius: 10px; /* Bordas arredondadas */
+        transition: 0.3s; /* Suaviza a cor quando passamos o mouse */
+    }
+
+    /* Cor específica para o botão SIM */
+    #btnSim {
+        background-color: #ff4d4d;
+        color: white;
+    }
+
+    /* Cor específica para o botão NÃO */
+    #btnNao {
+        background-color: #808080;
+        color: white;
+    }
+
+    /* Efeito ao passar o mouse */
+    button:hover {
+        transform: scale(1.1); /* O botão cresce um pouquinho */
+    }
